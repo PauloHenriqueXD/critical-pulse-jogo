@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Critical Pulse: baixar</title>
+<meta name="description" content="FPS low-poly de polícia contra ladrões, para jogar com amigos. Grátis para Windows.">
+<link rel="icon" href="img/icon.png">
+<style>
+@font-face{font-family:Rajdhani;src:url(fonts/Rajdhani-Bold.ttf);font-weight:700;font-display:swap}
+@font-face{font-family:Rajdhani;src:url(fonts/Rajdhani-Medium.ttf);font-weight:500;font-display:swap}
+:root{--bg:#12151c;--panel:#1b202a;--text:#e9ecf1;--muted:#aab3c0;--accent:#ffc93c;--police:#7ab4ff;--thieves:#ff8a6b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:500 1.15rem/1.5 Rajdhani,"Segoe UI",sans-serif}
+h1,h2,h3{font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:2rem;margin-bottom:1.25rem}
+h3{font-size:1.35rem}
+p{margin:.4rem 0;max-width:62ch}
+img{display:block;width:100%;height:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.25rem}
+header{background:linear-gradient(90deg,rgba(14,17,23,.92),rgba(14,17,23,.55) 60%,rgba(14,17,23,.1)),url(img/capa.jpg) center/cover}
+header .wrap{padding-top:clamp(4rem,12vw,8rem);padding-bottom:clamp(3rem,8vw,6rem)}
+h1{font-size:clamp(3rem,10vw,5.5rem)}
+header p{font-size:1.35rem;max-width:34ch}
+.button{display:inline-block;margin-top:1.5rem;padding:.8rem 1.6rem;background:var(--accent);color:#14161c;font-weight:700;font-size:1.35rem;text-decoration:none;border-radius:4px}
+.button:hover{background:#ffd969}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.small{color:var(--muted);font-size:1rem}
+section{padding-block:3.5rem}section.wrap{padding-block:3.5rem 2rem}.maps{margin-bottom:1.5rem}
+@media(max-width:700px){header{background:linear-gradient(rgba(14,17,23,.72),rgba(14,17,23,.9)),url(img/capa.jpg) center/cover}}
+header .small{color:#d5dbe4}
+.sides,.maps{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.side{background:var(--panel);display:grid;grid-template-columns:1fr 1fr}
+.side div{grid-column:1/-1;padding:1rem 1.25rem 1.25rem}
+.police h3{color:var(--police)}.thieves h3{color:var(--thieves)}
+figure{margin:0}figcaption{padding:.6rem 0}
+ol{margin:0;padding-left:1.4rem;max-width:66ch}li{margin:.7rem 0;padding-left:.3rem}
+.install{background:var(--panel)}
+code{font:.85rem/1.4 Consolas,monospace;overflow-wrap:anywhere}
+footer{padding:2rem 0 3rem}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Critical Pulse</h1>
+  <p>FPS de polícia contra ladrões para jogar com os amigos, com bots para completar os times.</p>
+  <a class="button" href="https://github.com/PauloHenriqueXD/critical-pulse-jogo/releases/latest/download/CriticalPulseLauncher.exe">Baixar para Windows</a>
+  <p class="small">Grátis, em teste. Versão 0.11.0. O launcher é pequeno e baixa o jogo (83 MB).</p>
+</div></header>
+<main>
+<section class="wrap">
+  <h2>Dois lados, uma bomba</h2>
+  <div class="sides">
+    <article class="side police"><img src="img/police1.jpg" alt="Policial com capacete e colete"><img src="img/police2.jpg" alt="Policial com boné e óculos">
+      <div><h3>Polícia</h3><p>Protege os dois locais e desarma a bomba antes do tempo acabar.</p></div></article>
+    <article class="side thieves"><img src="img/thief1.jpg" alt="Ladrão de camisa vermelha e boné"><img src="img/thief2.jpg" alt="Ladrão de camisa laranja e touca">
+      <div><h3>Ladrões</h3><p>Escolhem o caminho, plantam a bomba e seguram até explodir. No meio da partida, os lados trocam.</p></div></article>
+  </div>
+  <p>Também tem mata-mata em times.</p>
+</section>
+<section class="wrap">
+  <h2>Quatro mapas</h2>
+  <div class="maps">
+    <figure><img src="img/morro.jpg" loading="lazy" alt="Pracinha de uma favela com o Bar do Zé"><figcaption><h3>Morro</h3>Favela em três níveis, com becos, lajes e escadarias.</figcaption></figure>
+    <figure><img src="img/refinaria.jpg" loading="lazy" alt="Galpões e contêineres à beira-mar"><figcaption><h3>Refinaria</h3>Galpões e contêineres à beira-mar.</figcaption></figure>
+    <figure><img src="img/vila.jpg" loading="lazy" alt="Casas de barro no deserto"><figcaption><h3>Vila do Deserto</h3>Praça central, becos e muros com fresta.</figcaption></figure>
+    <figure><img src="img/arena.jpg" loading="lazy" alt="Pátio de concreto com caixas e muros"><figcaption><h3>Arena</h3>Pequena e direta, boa para mata-mata.</figcaption></figure>
+  </div>
+</section>
+<section class="install"><div class="wrap">
+  <h2>Como instalar</h2>
+  <ol>
+    <li>Baixe o <strong>CriticalPulseLauncher.exe</strong> e deixe num lugar fácil, como a área de trabalho.</li>
+    <li>O Windows pode avisar que o aplicativo não é reconhecido, porque ele ainda não tem assinatura digital. Se você baixou por esta página, clique em <strong>Mais informações</strong> e depois em <strong>Executar assim mesmo</strong>.</li>
+    <li>Clique em <strong>Instalar</strong> e depois em <strong>Jogar</strong>. Não precisa de administrador.</li>
+    <li>Crie sua conta no jogo e entre na sala com o código que seu amigo passar.</li>
+  </ol>
+  <p>Abra sempre pelo launcher: ele atualiza o jogo sozinho, e todos na sala precisam estar na mesma versão.</p>
+  <p>Para desinstalar, apague o launcher e a pasta <code>%LOCALAPPDATA%\CriticalPulse</code>.</p>
+</div></section>
+</main>
+<footer class="wrap small">
+  <p>Precisa de Windows 10 ou 11 (64 bits) e internet.</p>
+  <p>SHA-256 do launcher 1.0.0: <code>88ED1C608281476DB752309739034B2B3A2830CCBBB8BC97D28B476FEEB1778A</code></p>
+</footer>
+</body>
+</html>

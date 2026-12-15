@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Critical Pulse: baixar</title>
-<meta name="description" content="FPS low-poly de polícia contra ladrões, para jogar com amigos. Grátis para Windows.">
+<meta name="description" content="FPS low-poly de polícia contra ladrões, para jogar com amigos. Grátis para Windows e Android.">
 <link rel="icon" href="img/icon.png">
 <style>
 @font-face{font-family:Rajdhani;src:url(fonts/Rajdhani-Bold.ttf);font-weight:700;font-display:swap}
@@ -24,6 +24,10 @@ h1{font-size:clamp(3rem,10vw,5.5rem)}
 header p{font-size:1.35rem;max-width:34ch}
 .button{display:inline-block;margin-top:1.5rem;padding:.8rem 1.6rem;background:var(--accent);color:#14161c;font-weight:700;font-size:1.35rem;text-decoration:none;border-radius:4px}
 .button:hover{background:#ffd969}
+.buttons{display:flex;flex-wrap:wrap;gap:1rem;margin-top:1.5rem}.buttons .button{margin:0}
+.ghost{background:rgba(14,17,23,.6);color:var(--text);box-shadow:inset 0 0 0 2px var(--accent)}.ghost:hover{background:#2a3140}
+.android .ghost{background:var(--accent);color:#14161c}.android .windows{order:1;background:rgba(14,17,23,.6);color:var(--text);box-shadow:inset 0 0 0 2px var(--accent)}
+.devices{display:grid;gap:2.5rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));margin-bottom:1.5rem}.devices h3{margin-bottom:.8rem}
 :focus-visible{outline:3px solid #fff;outline-offset:3px}
 .small{color:var(--muted);font-size:1rem}
 section{padding-block:3.5rem}section.wrap{padding-block:3.5rem 2rem}.maps{margin-bottom:1.5rem}
@@ -41,11 +45,15 @@ footer{padding:2rem 0 3rem}
 </style>
 </head>
 <body>
+<script>if(/Android/i.test(navigator.userAgent))document.body.className="android"</script>
 <header><div class="wrap">
   <h1>Critical Pulse</h1>
   <p>FPS de polícia contra ladrões para jogar com os amigos, com bots para completar os times.</p>
-  <a class="button" href="https://github.com/PauloHenriqueXD/critical-pulse-jogo/releases/latest/download/CriticalPulseLauncher.exe">Baixar para Windows</a>
-  <p class="small">Grátis, em teste. Versão 0.11.1. O launcher é pequeno e baixa o jogo (83 MB).</p>
+  <div class="buttons">
+    <a class="button windows" href="https://github.com/PauloHenriqueXD/critical-pulse-jogo/releases/latest/download/CriticalPulseLauncher.exe">Baixar para Windows</a>
+    <a class="button ghost" href="https://github.com/PauloHenriqueXD/critical-pulse-jogo/releases/latest/download/CriticalPulse.apk">Baixar para Android</a>
+  </div>
+  <p class="small">Grátis, em teste. Versão 0.12.0. No PC, o launcher é pequeno e baixa o jogo (92 MB). No celular, o arquivo tem 105 MB.</p>
 </div></header>
 <main>
 <section class="wrap">
@@ -69,19 +77,32 @@ footer{padding:2rem 0 3rem}
 </section>
 <section class="install"><div class="wrap">
   <h2>Como instalar</h2>
+  <div class="devices">
+  <div><h3>No PC</h3>
   <ol>
     <li>Baixe o <strong>CriticalPulseLauncher.exe</strong> e deixe num lugar fácil, como a área de trabalho.</li>
     <li>O Windows pode avisar que o aplicativo não é reconhecido, porque ele ainda não tem assinatura digital. Se você baixou por esta página, clique em <strong>Mais informações</strong> e depois em <strong>Executar assim mesmo</strong>.</li>
-    <li>Clique em <strong>Instalar</strong> e depois em <strong>Jogar</strong>. Não precisa de administrador.</li>
+    <li>Se quiser, escolha outro lugar em <strong>Mudar pasta</strong>. Clique em <strong>Instalar</strong> e depois em <strong>Jogar</strong>. Não precisa de administrador.</li>
     <li>Crie sua conta no jogo e entre na sala com o código que seu amigo passar.</li>
   </ol>
-  <p>Abra sempre pelo launcher: ele atualiza o jogo sozinho, e todos na sala precisam estar na mesma versão.</p>
-  <p>Para desinstalar, apague o launcher e a pasta <code>%LOCALAPPDATA%\CriticalPulse</code>.</p>
+  <p>Abra sempre pelo launcher: ele atualiza o jogo sozinho.</p></div>
+  <div><h3>No celular Android</h3>
+  <ol>
+    <li>Abra esta página no celular e toque em <strong>Baixar para Android</strong>.</li>
+    <li>Abra o arquivo <strong>CriticalPulse.apk</strong>. O Android vai pedir permissão para instalar apps do navegador, porque o jogo ainda não está na Play Store. Permita só se você baixou por esta página.</li>
+    <li>Entre com sua conta do jogo, a mesma do PC, ou com o Google.</li>
+    <li>Você pode criar a sala pelo celular, mas alguém no PC precisa estar nela: é o PC que roda a partida.</li>
+  </ol>
+  <p>O celular não atualiza sozinho: quando sair versão nova, baixe por aqui e instale por cima.</p></div>
+  </div>
+  <p><strong>PC e celular jogam juntos</strong>, e todos na sala precisam estar na mesma versão.</p>
+  <p>Para desinstalar no PC, apague o launcher e a pasta <code>%LOCALAPPDATA%\CriticalPulse</code>. Se você mudou a pasta do jogo, apague também a pasta <code>CriticalPulse</code> que está nela.</p>
 </div></section>
 </main>
 <footer class="wrap small">
-  <p>Precisa de Windows 10 ou 11 (64 bits) e internet.</p>
-  <p>SHA-256 do launcher 1.0.0: <code>88ED1C608281476DB752309739034B2B3A2830CCBBB8BC97D28B476FEEB1778A</code></p>
+  <p>Precisa de internet e de Windows 10 ou 11 (64 bits) ou Android 8 ou mais novo (64 bits).</p>
+  <p>SHA-256 do launcher 1.1.0: <code>2A197FC1170E4E66F58F07E2CE022C41ADDA66880EC9C21A060910FD21508BE2</code></p>
+  <p>SHA-256 do APK 0.12.0: <code>8070A61A109F130B6A99A616AF945D142D2BE4B1846F3A27FBA1C87D987DCAC5</code></p>
 </footer>
 </body>
 </html>
